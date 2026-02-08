@@ -63,3 +63,4 @@ app/
     integration/
       test_search_e2e.py
       test_indexing_e2e.py# ports-and-adapters-retrieval-python-example
+# recommendation-ports-and-adapter
